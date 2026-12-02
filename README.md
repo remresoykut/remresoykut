@@ -4,7 +4,7 @@ AI Automation Engineer and technical lead at **[Vabers Teknoloji](https://vabers
 
 ### About this profile
 
-Vabers develops its products and client software in private repositories. Source code, test data and client material are not published here.
+The code behind these products and client systems exists, but it is not public. It is commercial software developed in private repositories, under company and client confidentiality, so source code, test data and client material are not published here. I am happy to walk through architecture and engineering decisions in a technical conversation.
 
 ### Products
 
@@ -13,7 +13,19 @@ Vabers develops its products and client software in private repositories. Source
 - **Vabers Insight**: decision-support dashboard for industrial data. Coming soon.
 - **Vabers Assist**: AI assistant that answers from a company's internal documents, such as SOPs and wikis. Coming soon.
 
-These are the products we present publicly, and they are a small part of what we build. Most of our work, including client systems, ERP integrations and internal tools, is developed privately and is not shown here. Product details at [vabers.com/en/products](https://vabers.com/en/products); for anything else, [get in touch](https://vabers.com/en/contact).
+Product details at [vabers.com/en/products](https://vabers.com/en/products).
+
+### Client work
+
+Alongside the products, I build software for client companies. The details are confidential; in broad terms:
+
+- Custom ERP modules and AI integrations
+- AI-assisted accounting software with tax-authority (GİB) integration
+- Cybersecurity software
+- Tracking software for the security services sector
+- Inventory-tracking system design
+
+For anything else, [get in touch](https://vabers.com/en/contact).
 
 ### Principles
 
